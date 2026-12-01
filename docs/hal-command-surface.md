@@ -847,6 +847,31 @@ output as approved.
 
 ---
 
+### `exports`
+
+Read-only view of mqobsidian's canonical export bundle, as mq-agent's consumer
+sees it.
+
+| Property | Value |
+|---|---|
+| `mq-hal` | `mq-hal exports [--json]` |
+| Backend | `hal/exports.py` (transport), `hal/exports_view.py` (presentation) |
+| Read-only | Yes |
+| Memory write | No |
+| Consumes | `mq.obsidian-export-status.v1` from `mq-agent obsidian exports status --json` |
+
+Shows whether mq-agent's consumer would accept the bundle (`consumer ready`),
+the consumer's own rejection reason, the policy's maximum age, per-surface ages
+and mqobsidian's last refresh record (state, time, outcome, problems). mq-hal
+never reads the vault, applies no age threshold and maps no states: everything
+is shown as mq-agent reported it. `--json` prints mq-agent's bytes unchanged.
+When no report is obtained (mq-agent missing, crashed, timed out, or not
+serving the contract) it prints only the transport error on stderr and exits
+non-zero. A refresh is requested through `mq-agent obsidian exports refresh`,
+not through mq-hal.
+
+---
+
 ### \`feedback\`
 
 Read-only consumer of the authoritative mq-agent Feedback Engine.

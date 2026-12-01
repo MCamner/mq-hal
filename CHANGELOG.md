@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+### Added
+
+- `mq-hal exports [--json]`: read-only view of mqobsidian's canonical export
+  bundle as reported by `mq-agent obsidian exports status --json`: whether the
+  consumer would accept it, why not, surface ages and the last refresh record.
+  mq-hal never reads the vault and adds no threshold or state of its own.
+  `mq.obsidian-export-status.v1` is declared under `compatibility.consumes`.
+
 ## [2.6.1] - 2026-11-03
 
 ### Fixed
