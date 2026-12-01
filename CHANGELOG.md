@@ -6,6 +6,11 @@
 
 ### Added
 
+- `mq-hal outcomes [--json]`: read-only view of routing-outcome transfer drift
+  as reported by `mq-agent route outcomes status --json`: the state, the write
+  gate's counts and the last transfer record. mq-hal never reads either store
+  and maps no states of its own. `mq.route-outcome-transfer-status.v1` is
+  declared under `compatibility.consumes`.
 - `mq-hal exports [--json]`: read-only view of mqobsidian's canonical export
   bundle as reported by `mq-agent obsidian exports status --json`: whether the
   consumer would accept it, why not, surface ages and the last refresh record.
