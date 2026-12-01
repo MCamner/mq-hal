@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   parity:
-    runs-on: macos-latest
+    # Avoid the ARM64 hosted-runner capacity queue; keep the full macOS gate.
+    runs-on: macos-15-intel
     steps:
       - name: Checkout
         uses: actions/checkout@v4
