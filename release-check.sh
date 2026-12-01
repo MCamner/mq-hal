@@ -61,7 +61,7 @@ _pyfiles=(
   scripts/repo_status.py scripts/repo_status_json.py scripts/ci_status.py scripts/brief.py
   scripts/release_brief.py scripts/audit.py scripts/stack_status.py
   hal/stack.py hal/status.py hal/doctor.py hal/brain.py hal/context.py hal/route.py
-  hal/feedback_view.py hal/changes.py
+  hal/feedback_view.py hal/changes.py hal/exports.py hal/exports_view.py
   hal/release.py hal/provider.py scripts/memory_status.py scripts/repo_memory.py
   scripts/agent_brief.py scripts/hello.py scripts/model_profiles.py
   scripts/model_status.py scripts/model_test.py scripts/version.py
@@ -197,6 +197,7 @@ _smoke release-published-smoke.sh
 _smoke provenance-transport-smoke.sh
 _smoke provenance-presentation-smoke.sh
 _smoke compatibility-smoke.sh
+_smoke exports-smoke.sh
 _smoke docs-smoke.sh
 [[ "${#BLOCKERS[@]}" -eq "$_smoke_start" ]] && pass "all smoke tests passed"
 
