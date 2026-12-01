@@ -70,6 +70,11 @@ case "${1:-}" in
     exec python3 "$ROOT/hal/exports_view.py" "$@"
     ;;
 
+  outcomes)
+    shift || true
+    exec python3 "$ROOT/hal/outcomes_view.py" "$@"
+    ;;
+
   feedback)
     shift || true
     exec python3 "$ROOT/hal/feedback_view.py" "$@"

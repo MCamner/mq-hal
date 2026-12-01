@@ -872,6 +872,29 @@ not through mq-hal.
 
 ---
 
+### `outcomes`
+
+Read-only view of how far mq-agent's runtime routing-outcome store is from
+mqobsidian's durable history.
+
+| Property | Value |
+|---|---|
+| `mq-hal` | `mq-hal outcomes [--json]` |
+| Backend | `hal/outcomes.py` (transport), `hal/outcomes_view.py` (presentation) |
+| Read-only | Yes |
+| Memory write | No |
+| Consumes | `mq.route-outcome-transfer-status.v1` from `mq-agent route outcomes status --json` |
+
+Shows mq-agent's state (`in-sync`, `drift` or `unavailable`), the counts the
+write gate's check produced, and mqobsidian's last transfer record. mq-hal
+never reads either store and maps no states; a future state prints verbatim.
+`--json` prints mq-agent's bytes unchanged. When no report is obtained it
+prints only the transport error on stderr and exits non-zero. A transfer is
+requested through `mq-agent route outcomes transfer --confirm`, not through
+mq-hal.
+
+---
+
 ### \`feedback\`
 
 Read-only consumer of the authoritative mq-agent Feedback Engine.
