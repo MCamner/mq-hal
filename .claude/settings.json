@@ -34,7 +34,6 @@
       "Bash(gh -R McAmner/mq-hal run watch --exit-status)",
       "Bash(bash tools/check-command-docs.sh)",
       "Bash(./release-check.sh --dry-run)",
-      "Bash(python3 -c ' *)",
       "Bash(mq-hal doctor *)",
       "Bash(mq-hal config-check *)",
       "Bash(MQ_HAL_STATE_DIR=/tmp/hal-learn-test python3 scripts/learn.py add --repo mq-hal --source manual --task 'version sync before release' --lesson 'Always update README badge, CHANGELOG, docs/index.html together.' --validation 'release-check --dry-run passes')",
