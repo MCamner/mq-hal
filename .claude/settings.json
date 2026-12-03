@@ -49,7 +49,6 @@
     "deny": [
       "Bash(git reset --hard*)",
       "Bash(git -C * reset --hard*)",
-      "Bash(rm -rf*)",
       "Read(./.env)",
       "Read(./.env.*)"
     ],
@@ -57,7 +56,10 @@
       "Bash(git push --force*)",
       "Bash(git push -f*)",
       "Bash(git -C * push --force*)",
-      "Bash(git -C * push -f*)"
+      "Bash(git -C * push -f*)",
+      "Bash(rm -rf*)",
+      "Bash(rm -fr*)",
+      "Bash(rm -r *)"
     ]
   }
 }
