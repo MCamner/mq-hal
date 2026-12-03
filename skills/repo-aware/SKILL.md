@@ -89,6 +89,17 @@ For broader changes:
 ./release-check.sh
 ```
 
+## Gotchas
+
+- `bin/mq-hal` has two surfaces. `mq-hal <word> --repo X` works only if
+  `<word>` has a `case` arm in `bin/mq-hal`. Otherwise it falls through to the
+  prompt router in `scripts/hal.py`, whose argparse rejects `--repo` (exit 2).
+- The prompt router resolves an unknown repo name silently to `default_repo`
+  (macos-scripts) and exits 0. A wrong repo name therefore looks like success.
+- Callers such as mq-mcp's `hal_repo_report` need real subcommands, not
+  intents. When a caller needs a new mode, add a `case` arm here and document it
+  in `docs/COMMAND_SURFACE.md`.
+
 ## Guardrails
 
 - Preserve the rule that Ollama returns intent JSON and Python decides what is allowed.
