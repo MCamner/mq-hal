@@ -6,6 +6,11 @@
 
 ### Added
 
+- `mq-hal follow-up [--json]`: read-only view of mq-agent's durable task
+  follow-up as reported by `mq-agent follow-up status --json`: waiting tasks,
+  the last observation, stop reasons and findings, report ids, delivery totals
+  and the scheduler state. mq-hal never opens the follow-up store and changes
+  no task. `mq.follow-up-status.v1` is declared under `compatibility.consumes`.
 - `mq-hal outcomes [--json]`: read-only view of routing-outcome transfer drift
   as reported by `mq-agent route outcomes status --json`: the state, the write
   gate's counts and the last transfer record. mq-hal never reads either store
