@@ -895,6 +895,31 @@ mq-hal.
 
 ---
 
+### `follow-up`
+
+Read-only view of mq-agent's durable task follow-up (PR/CI watching).
+
+| Property | Value |
+|---|---|
+| `mq-hal` | `mq-hal follow-up [--json]` |
+| Backend | `hal/follow_up.py` (transport), `hal/follow_up_view.py` (presentation) |
+| Read-only | Yes |
+| Memory write | No |
+| Consumes | `mq.follow-up-status.v1` from `mq-agent follow-up status --json` |
+
+Shows mq-agent's `overall`, the scheduler state and last run, delivery totals,
+and per task: state, repo and pull request, checks used, the last observation
+(time, outcome, reason), the next check, the report id and delivery status.
+Unreadable records and findings print as listed. mq-hal never opens the
+follow-up store, applies no staleness rule and maps no states; a future state,
+reason or finding code prints verbatim. `--json` prints mq-agent's bytes
+unchanged. When no report is obtained it prints only the transport error on
+stderr and exits non-zero. Tasks are created, paused or cancelled through
+`mq-agent follow-up`, and the scheduler through `mqlaunch follow-up`, not
+through mq-hal.
+
+---
+
 ### \`feedback\`
 
 Read-only consumer of the authoritative mq-agent Feedback Engine.

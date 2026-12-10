@@ -27,6 +27,7 @@ The detailed reference with flags, examples, and backend notes is in
 | `compatibility` | — | No | No | No | — |
 | `exports` | — | No | No | No | — |
 | `outcomes` | — | No | No | No | — |
+| `follow-up` | — | No | No | No | — |
 | `route` | — | No | No | No | — |
 | `feedback` | — | No | No | No | `feedback` |
 | `dashboard` | no-argument `mq-hal` | No | No | No | — |
