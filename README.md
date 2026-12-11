@@ -3,7 +3,7 @@
 Local operator layer for the MQ stack.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Version](https://img.shields.io/badge/version-2.6.1-blue)](VERSION)
+[![Version](https://img.shields.io/badge/version-2.7.0-blue)](VERSION)
 
 `mq-hal` gives a human-friendly command surface for local repo status, stack
 status, release status, runtime health, model-routing evidence, mqobsidian context readiness, and safe
@@ -199,9 +199,9 @@ Do not put HAL business logic in `macos-scripts`; expose it through a thin
 
 ## Roadmap
 
-Current release is v2.6.1 (Stack Evidence Views): read-only views over the
-action ledger, changed-file verification, stack compatibility, route
-readiness and feedback, with routing still local-first. Full release map: [ROADMAP.md](ROADMAP.md).
+Current release is v2.7.0 (Follow-up, Export and Outcome Views): read-only
+views of mq-agent's task follow-up, mqobsidian's export bundle and routing
+outcome drift, on top of the v2.6 evidence views. Routing stays local-first. Full release map: [ROADMAP.md](ROADMAP.md).
 
 ## Docs
 

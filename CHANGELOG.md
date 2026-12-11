@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [2.7.0] - 2026-12-11
+
 ### Added
 
 - `mq-hal follow-up [--json]`: read-only view of mq-agent's durable task
@@ -11,6 +13,7 @@
   the last observation, stop reasons and findings, report ids, delivery totals
   and the scheduler state. mq-hal never opens the follow-up store and changes
   no task. `mq.follow-up-status.v1` is declared under `compatibility.consumes`.
+  Needs mq-agent v1.42.0 or later.
 - `mq-hal outcomes [--json]`: read-only view of routing-outcome transfer drift
   as reported by `mq-agent route outcomes status --json`: the state, the write
   gate's counts and the last transfer record. mq-hal never reads either store
@@ -21,6 +24,12 @@
   consumer would accept it, why not, surface ages and the last refresh record.
   mq-hal never reads the vault and adds no threshold or state of its own.
   `mq.obsidian-export-status.v1` is declared under `compatibility.consumes`.
+
+### Changed
+
+- CI runs the HAL smoke tests on macOS Intel (#78).
+- Shared Claude Code settings keep no machine-specific allow rules and no
+  broad `python3 -c` rule; deny and ask rules were added (#76, #77).
 
 ## [2.6.1] - 2026-11-03
 
