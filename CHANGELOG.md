@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- `verifier-mq-hal`: shared Codex/Claude runtime-verification skill with isolated state, deterministic CLI probes and explicit fixture/live evidence boundaries.
+
 ## [2.7.0] - 2026-12-11
 
 ### Added

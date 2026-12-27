@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify mq-hal"
+  short_description: "Verifiera HAL-kommandon med isolerad körning"
+  default_prompt: "Använd $verifier-mq-hal för att verifiera den aktuella mq-hal-ändringen genom riktig CLI-körning och rapportera evidens."
