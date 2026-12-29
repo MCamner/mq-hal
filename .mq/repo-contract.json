@@ -20,5 +20,5 @@
     ]
   },
   "next_focus": "maintenance — present current-era learned-routing evidence without moving routing authority",
-  "release_mode": "direct"
+  "release_mode": "pull_request"
 }
