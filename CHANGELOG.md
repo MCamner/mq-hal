@@ -8,6 +8,12 @@
 
 - `verifier-mq-hal`: shared Codex/Claude runtime-verification skill with isolated state, deterministic CLI probes and explicit fixture/live evidence boundaries.
 
+### Fixed
+
+- `.mq/repo-contract.json` declares `release_mode: pull_request`. `main` requires
+  passing checks, for admins too, so the direct push that `direct` allowed would
+  be rejected after the release commit and tag already existed locally.
+
 ## [2.7.0] - 2026-12-11
 
 ### Added
