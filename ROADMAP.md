@@ -45,7 +45,7 @@ It should be:
 Latest stable release:
 
 ```text
-v2.5.0 — Explicit Cloud Code Planning
+v2.7.0 — Follow-up, routing-outcome and export status views
 ```
 
 Completed foundation:
@@ -76,6 +76,9 @@ Completed foundation:
 - Operator Feedback Polish — explicit dashboard and action outcomes (v2.2)
 - Local-First Model Routing Control Room — advisory routing visibility (v2.3)
 - Runtime Provenance Presentation — show which code the stack runs (v2.4)
+
+Unreleased on `main`: shared Codex/Claude runtime-verification skill.
+Release details: [CHANGELOG.md](CHANGELOG.md).
 
 Current recommended next step:
 
@@ -121,6 +124,9 @@ Maintenance — keep routing advisory until a fresh evidence set passes the gate
 | v2.3.0  | Local-First Model Routing Control Room               | Done    |
 | v2.4.0  | Runtime Provenance Presentation                      | Done    |
 | v2.5.0  | Explicit Cloud Code Planning                         | Done    |
+| v2.6.0 | Action ledger, verification and compatibility views | Done |
+| v2.6.1 | Repo-status JSON, CI and release-check fixes | Done |
+| v2.7.0 | Follow-up, routing-outcome and export status views | Done |
 
 ---
 
