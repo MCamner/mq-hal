@@ -16,7 +16,8 @@
       "mq.stack-compatibility.v1",
       "mq.obsidian-export-status.v1",
       "mq.route-outcome-transfer-status.v1",
-      "mq.follow-up-status.v1"
+      "mq.follow-up-status.v1",
+      "mq.agent-worker-status.v1"
     ]
   },
   "next_focus": "maintenance — present current-era learned-routing evidence without moving routing authority",
