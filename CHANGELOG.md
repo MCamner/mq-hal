@@ -6,6 +6,8 @@
 
 ### Added
 
+- `mq-hal worker [--json]` presents mq-agent worker status without reading its store or changing jobs.
+
 - `verifier-mq-hal`: shared Codex/Claude runtime-verification skill with isolated state, deterministic CLI probes and explicit fixture/live evidence boundaries.
 
 ### Fixed
